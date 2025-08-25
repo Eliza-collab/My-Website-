@@ -1,63 +1,127 @@
+
 body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 0;
-  background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
 }
 
-header {
-  background-color: #333;
-  color: white;
-  padding: 1em;
-  text-align: center;
+.container {
+    display: flex;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+    width: 90%;
+    overflow: hidden;
 }
 
-nav a {
-  margin: 0 10px;
-  color: white;
-  text-decoration: none;
+.left-section {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #333;
 }
 
-.products {
-  padding: 2em;
-  text-align: center;
+.left-section h1 {
+    font-size: 1.2em;
+    color: #666;
+    margin-bottom: 10px;
 }
 
-.product-card {
-  display: inline-block;
-  margin: 1em;
-  padding: 1em;
-  background-color: white;
-  border: 1px solid #ccc;
-  width: 150px;
+.left-section h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    line-height: 1.2;
 }
 
-.form-container {
-  max-width: 400px;
-  margin: 3em auto;
-  padding: 2em;
-  background-color: white;
-  border-radius: 5px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+.left-section p {
+    font-size: 1em;
+    line-height: 1.6;
+    margin-bottom: 20px;
 }
 
-form label {
-  display: block;
-  margin-top: 1em;
+.contact-info p {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 0.9em;
 }
 
-form input {
-  width: 100%;
-  padding: 0.5em;
-  margin-top: 0.5em;
+.contact-info img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
 }
 
-button {
-  margin-top: 1em;
-  padding: 0.7em;
-  width: 100%;
-  background-color: #333;
-  color: white;
-  border: none;
-  cursor: pointer;
+.right-section {
+    flex: 1;
+    padding: 40px;
+    background-color: #f9f9f9;
+    border-radius: 0 15px 15px 0;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    background-color: #fff;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 1.1em;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+    background-color: #0056b3;
+}
+
+.submit-button .arrow {
+    font-size: 1.5em;
+    margin-right: 10px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .right-section {
+        border-radius: 0 0 15px 15px;
+    }
 }
